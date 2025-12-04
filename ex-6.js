@@ -4,3 +4,11 @@ let totalParts = 13000;
 
 let concatSentence;
 let literalSentence;
+
+concatSentence = "Total: " + totalParts + " Machine"
+
+console.log(concatSentence);
+
+literalSentence = `Total: ${totalParts} Machine`;
+
+console.log(literalSentence);
