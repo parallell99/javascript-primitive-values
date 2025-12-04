@@ -2,5 +2,6 @@
 
 let totalParts = 13000;
 
-let concatSentence;
-let literalSentence;
+let concatSentence = "total: "+totalParts+" Machine parts";
+let literalSentence = `total: ${totalParts} Machine parts`;
+
